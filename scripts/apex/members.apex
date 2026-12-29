@@ -1,4 +1,3 @@
-apex
 // Build three objects from the same class
 MemberProfile aisha = new MemberProfile('Aisha', 34, 'Hospital');
 MemberProfile tom   = new MemberProfile('Tom', 52, 'Extras');
